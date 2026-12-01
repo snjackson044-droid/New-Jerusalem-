@@ -12,7 +12,7 @@ It compiles the program with:
 g++ -std=c++17 -Wall -Wextra -o newjerusalem newjerusalem.cpp
 ```
 
-Then it runs three smoke tests:
+Then it runs nine smoke tests:
 
 1. **Start up and shut down** — the menu shows, all engines report
    Active, and the program shuts down cleanly.
@@ -21,6 +21,19 @@ Then it runs three smoke tests:
    Character) Active.
 3. **Add knowledge and search for it** — adds a record (History / Test
    Record) and finds it again with a search for "test".
+4. **Character remembers a name across runs** — teaches "my name is
+   Saul" in one run and recalls it in a fresh run (memory file).
+5. **Character teaches and recalls a fact** — "remember that my
+   favourite colour is blue" then "what is my favourite colour?".
+6. **Character answers about the ecosystem** — "tell me about
+   FoxMail" names the Outlook-like mail system.
+7. **Character searches knowledge from chat** — "search test"
+   finds the record added in test 3.
+8. **Character adds knowledge from chat** — "add knowledge" saves a
+   record from inside the conversation.
+9. **Character is honest about live news** — asked for the top news
+   stories, it says it has no live news feed instead of inventing
+   headlines.
 
 ## Running the checks locally
 
@@ -28,7 +41,7 @@ Then it runs three smoke tests:
 bash scripts/newjerusalem-check.sh
 ```
 
-The script compiles the program, runs the same three smoke tests in a
+The script compiles the program, runs the same nine smoke tests in a
 temporary directory (so the runtime files `newjerusalem_*.txt` are not
 left in the repo), and reports success or failure.
 
